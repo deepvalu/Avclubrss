@@ -943,6 +943,17 @@
   "override": null,
   "week": "2026-07-26"
  },
+ "Pride And Prejudice (Netflix)": {
+  "type": "show",
+  "imdb": "tt0112130",
+  "title": "Pride and Prejudice",
+  "year": 1995,
+  "exact": true,
+  "ambiguous": true,
+  "override": null,
+  "week": "2026-11-29",
+  "synced": true
+ },
  "Reacher, season 4 (Prime Video)": {
   "type": "show",
   "imdb": "tt9288030",
@@ -1673,6 +1684,17 @@
    "type": "movie"
   },
   "week": "2025-12-28"
+ },
+ "Trinity (Netflix)": {
+  "type": "movie",
+  "imdb": "tt34140508",
+  "title": "Trinity",
+  "year": 2025,
+  "exact": true,
+  "ambiguous": false,
+  "override": null,
+  "week": "2026-11-29",
+  "synced": true
  },
  "Trying, season 5 (Apple TV)": {
   "type": "show",
