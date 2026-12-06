@@ -781,6 +781,17 @@
   "override": null,
   "week": "2026-01-18"
  },
+ "Mix Tape (AMC+)": {
+  "type": "show",
+  "imdb": "tt30505625",
+  "title": "Mix Tape",
+  "year": 2025,
+  "exact": true,
+  "ambiguous": true,
+  "override": null,
+  "week": "2026-12-06",
+  "synced": true
+ },
  "Monster: The Lizzie Borden Story (Netflix)": {
   "type": "show",
   "tmdb": 299939,
@@ -1526,6 +1537,17 @@
   "override": null,
   "week": "2026-02-01"
  },
+ "The Murder Of JonBenét Ramsey (Netflix)": {
+  "type": "show",
+  "imdb": "tt31614143",
+  "title": "The Murder of JonBenét Ramsey",
+  "year": 2026,
+  "exact": true,
+  "ambiguous": false,
+  "override": null,
+  "week": "2026-12-06",
+  "synced": true
+ },
  "The New Stanford Prison Experiment (Netflix)": {
   "type": "show",
   "imdb": "tt46658083",
@@ -1669,6 +1691,17 @@
   "synced": true,
   "override": null,
   "week": "2026-05-17"
+ },
+ "Timberlake (Apple TV)": {
+  "type": "show",
+  "imdb": "tt52101992",
+  "title": "Timberlake",
+  "year": 2026,
+  "exact": true,
+  "ambiguous": false,
+  "override": null,
+  "week": "2026-12-06",
+  "synced": true
  },
  "Together (Hulu)": {
   "type": "movie",

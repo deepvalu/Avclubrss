@@ -18,3 +18,4 @@ Picks the sync couldn't match. Add fixes to mdblist_overrides.json.
 2026-11-22  The Hunting Wives (Netflix), season 2  [searched: The Hunting Wives (Netflix)]
 2026-11-29  Bad Monkey (Apple TV), season 2  [searched: Bad Monkey (Apple TV)]
 2026-11-29  P-Valley (Starz), season 3  [searched: P-Valley (Starz)]
+2026-12-06  Only Murders In The Building (Hulu), season 6  [searched: Only Murders In The Building (Hulu)]
