@@ -463,6 +463,17 @@
   "override": null,
   "week": "2026-07-26"
  },
+ "Frisco King (Paramount+)": {
+  "type": "show",
+  "imdb": "tt37196475",
+  "title": "Frisco King",
+  "year": 2026,
+  "exact": true,
+  "ambiguous": false,
+  "override": null,
+  "week": "2026-12-13",
+  "synced": true
+ },
  "From": {
   "type": "show",
   "imdb": "tt9813792",
@@ -965,6 +976,17 @@
   "week": "2026-11-29",
   "synced": true
  },
+ "Ray Gunn (Netflix)": {
+  "type": "movie",
+  "imdb": "tt18270542",
+  "title": "Ray Gunn",
+  "year": 2026,
+  "exact": true,
+  "ambiguous": false,
+  "override": null,
+  "week": "2026-12-13",
+  "synced": true
+ },
  "Reacher, season 4 (Prime Video)": {
   "type": "show",
   "imdb": "tt9288030",
@@ -1276,6 +1298,17 @@
   "synced": true,
   "override": null,
   "week": "2026-08-02"
+ },
+ "Ted: The Animated Series (Peacock)": {
+  "type": "show",
+  "imdb": "tt36881756",
+  "title": "ted: the animated series",
+  "year": 2026,
+  "exact": true,
+  "ambiguous": false,
+  "override": null,
+  "week": "2026-12-13",
+  "synced": true
  },
  "Tell Me Lies, season 3 (Hulu)": {
   "type": "show",
@@ -1750,6 +1783,17 @@
   "synced": true,
   "override": null,
   "week": "2026-04-26"
+ },
+ "Unaccustomed Earth (Netflix)": {
+  "type": "show",
+  "imdb": "tt36634761",
+  "title": "Unaccustomed Earth",
+  "year": 2026,
+  "exact": true,
+  "ambiguous": false,
+  "override": null,
+  "week": "2026-12-13",
+  "synced": true
  },
  "Vanished (MGM+)": {
   "type": "show",
