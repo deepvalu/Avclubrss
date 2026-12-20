@@ -1460,6 +1460,17 @@
   "override": null,
   "week": "2026-05-24"
  },
+ "The Further Mis-Adventures Of Cliff Booth movie (Netflix)": {
+  "type": "movie",
+  "imdb": "tt36408401",
+  "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+  "year": 2026,
+  "exact": true,
+  "ambiguous": false,
+  "override": null,
+  "week": "2026-12-20",
+  "synced": true
+ },
  "The Gentlemen, season 2 (Netflix)": {
   "type": "show",
   "imdb": "tt13210838",
