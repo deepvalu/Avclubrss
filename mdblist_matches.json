@@ -1647,6 +1647,17 @@
   "override": null,
   "week": "2026-05-10"
  },
+ "The Rockford Files (NBC)": {
+  "type": "show",
+  "imdb": "tt0071042",
+  "title": "The Rockford Files",
+  "year": 1974,
+  "exact": true,
+  "ambiguous": true,
+  "override": null,
+  "week": "2026-12-27",
+  "synced": true
+ },
  "The Shards (FX)": {
   "type": "show",
   "imdb": "tt27543562",

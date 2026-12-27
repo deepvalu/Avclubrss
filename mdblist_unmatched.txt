@@ -21,3 +21,6 @@ Picks the sync couldn't match. Add fixes to mdblist_overrides.json.
 2026-12-06  Only Murders In The Building (Hulu), season 6  [searched: Only Murders In The Building (Hulu)]
 2026-12-20  Emily In Paris (Netflix), season 6, final season  [searched: Emily In Paris (Netflix)]
 2026-12-20  The Other Bennet Sister: Becoming Mrs Hayward holiday special (BritBox)  [searched: The Other Bennet Sister: Becoming Mrs Hayward holiday]
+2026-12-27  The Onion Holiday Bowl (The CW)  [searched: The Onion Holiday Bowl]
+2026-12-27  Anne Rice's Mayfair Witches (AMC), season 3  [searched: Anne Rice's Mayfair Witches (AMC)]
+2026-12-27  The Day (Paramount+)  [searched: The Day]
